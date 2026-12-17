@@ -270,7 +270,15 @@ body {
   color: var(--white-font-color);
   display: block;
   padding-left: 1rem;
+  padding-top: 5px;
+  padding-bottom: 5px;
   border-left: 2px solid var(--purple-font-color);
+  background-color: var(--white);
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  border-top: 1px solid var(--soft-border);
+  border-bottom: 1px solid var(--soft-border);
+  border-right: 1px solid var(--soft-border);
 }
 
 .recent-post p {
@@ -520,6 +528,7 @@ body {
   opacity: 0.6;
   border-top: 1px solid var(--soft-border);
   gap: 1rem;
+  background-color: var(--scroll-bar-black);
 }
 
 .footer-left,
@@ -546,7 +555,7 @@ body {
 
 .footer-center a:hover,
 .footer-right a:hover {
-  color: var(--purple-font-color);
+  color: var(--gray-font-color-2);
 }
 
 /* Shared page layout */
@@ -577,19 +586,24 @@ body {
   margin-top: 3rem;
   display: grid;
   gap: 2rem;
+  z-index: 1;
+}
+
+.projects-list a{
+  z-index: 1;
 }
 
 .project-card {
   padding: 1.5rem;
   border: 1px solid var(--soft-border);
   border-radius: 6px;
-  background: var(--midnight-black);
+  background: var(--white);
 }
 
 .project-card h2 {
   font-size: 1.2rem;
   margin-bottom: 0.5rem;
-  color: var(--burple-dark-font-color)
+  color: var(--white-font-color)
 }
 
 .project-card p {
@@ -747,7 +761,7 @@ body {
   padding: 3rem 2rem;
   border-radius: 12px;
   border: 1px solid var(--soft-border);
-  background: var(--midnight-black);
+  background: var(--white);
   overflow: hidden;
 }
 
@@ -757,8 +771,12 @@ body {
   max-width: 720px;
 }
 
+.featured-post a{
+  color: var(--gray-font-color-2);
+}
+
 .featured-label {
-  color: var(--purple-font-color);
+  color: var(--gray-font-color-2);
   font-size: 0.8rem;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -766,6 +784,11 @@ body {
 
 .blog-topics {
   margin: 4rem 0 2rem;
+  z-index: 1;
+}
+
+.blog-topics span{
+  z-index: 1;
 }
 
 .topic-list {
@@ -782,6 +805,7 @@ body {
   border: 1px solid var(--soft-border);
   font-size: 0.85rem;
   color: var(--gray-font-color-2);
+  background-color: var(--white);
 }
 
 .blog-list {
@@ -794,9 +818,10 @@ body {
   padding: 1.4rem;
   border-radius: 10px;
   border: 1px solid var(--soft-border);
-  background: var(--midnight-black);
+  background: var(--white);
   text-decoration: none;
   color: inherit;
+  z-index: 1;
 }
 
 .blog-item-header {
@@ -811,7 +836,7 @@ body {
 }
 
 .read-more {
-  color: var(--purple-font-color);
+  color: var(--gray-font-color-2);
   font-size: 0.9rem;
 }
 
@@ -834,6 +859,7 @@ body {
   border-radius: 999px;
   border: 1px solid var(--soft-border);
   color: var(--gray-font-color-2);
+  background-color: var(--scroll-bar-black);
 }
 
 .tag-list button, .topic-list button{
@@ -1081,7 +1107,7 @@ appearance: none;
 .math-symbols span {
   position: absolute;
   font-size: 1.6rem;
-  color: var(--purple-font-color);
+  color: var(--scroll-bar-black);
   opacity: 0.12;
   font-weight: 500;
 }
@@ -1154,12 +1180,11 @@ appearance: none;
   inset: 0;
   background-image: repeating-linear-gradient(
     135deg,
-    rgba(255, 255, 255, 0.05),
-    rgba(255, 255, 255, 0.05) 1px,
+    alpha(from var(--gray-font-color-2) / 5%),
+    alpha(from var(--gray-font-color-2) / 15%),
     transparent 1px,
     transparent 24px
   );
-  opacity: 0.3;
 }
 
 /*search bar*/
@@ -1176,7 +1201,7 @@ appearance: none;
   font-size: 0.95rem;
   border-radius: 10px;
   border: 1px solid var(--white-font-color);
-  background: var(--midnight-black);
+  background: var(--white);
   transition: border 0.2s ease, box-shadow 0.2s ease;
   color: var(--white-font-color);
 }

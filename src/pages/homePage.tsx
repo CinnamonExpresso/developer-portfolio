@@ -1,4 +1,5 @@
 import SmallLst from "../components/misc/smallList";
+import FeaturedCard from "../components/main/featuredCard";
 
 export default function HomePage() {
   return (
@@ -13,7 +14,7 @@ export default function HomePage() {
         {/* Intro */}
         <section className="content home-intro">
           <p>
-            I study Mathematics, Physics, and Philosophy. My academic interests
+            I study Mathematics. My academic interests
             currently center on calculus and the general applications of both mathematics and physics.
           </p>
         </section>
@@ -21,21 +22,8 @@ export default function HomePage() {
         <SmallLst title={"Current Focus"} lst={["Multivariable, Vector, and tensor Calculus", "Mathematical proofs", "Physics"]}/>
         {/* Featured links */}
         <section className="home-featured">
-          <div className="featured-card">
-            <h3>Projects</h3>
-            <p>
-              Some projects I've worked on. Mostly just programming related stuff.
-            </p>
-            <a href="/projects">View projects →</a>
-          </div>
-          <div className="featured-card">
-            <h3>Blog</h3>
-            <p>
-              Short notes on mathematics, problem-solving, philosophy, and
-              various ideas.
-            </p>
-            <a href="/blog">Read posts →</a>
-          </div>
+          <FeaturedCard title={"Projects"} desc={"Some projects I've worked on. Mostly just programming related stuff."} button_txt={"View projects"}/>
+          <FeaturedCard title={"Blog"} desc={"Short notes on mathematics, problem-solving, philosophy, and various ideas."} button_txt={"Read posts"}/>
         </section>
         </header>
         {/*Blog posts*/}
