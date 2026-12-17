@@ -44,8 +44,7 @@ export default function AboutPage() {
               lst={[
                 "Dean’s List (2 semesters)",
                 "President’s List (2 semesters)",
-                "Honors College (Admitted 05/05/2025)",
-                "Math Society (Admitted Fall 2025)",
+                "Honors College (Admitted 05/05/2025)"
               ]}
             />
           </div>
